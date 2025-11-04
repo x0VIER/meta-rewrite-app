@@ -1,0 +1,11 @@
+{"time":"2025-11-04T01:47:05.353062721-05:00","level":"INFO","msg":"Sentry initialized","dsn":"https://962d173a894d***","environment":"PROD","release":"6.1.5","sandbox_id":"i4940tejz1xv9cvzrwfh5"}
+{"time":"2025-11-04T01:47:05.353487349-05:00","level":"INFO","msg":"Sentry initialized successfully"}
+{"time":"2025-11-04T01:47:05.353502429-05:00","level":"INFO","msg":"State sync started","log_file":"/home/ubuntu/.logs/state-sync/state-sync.log"}
+{"time":"2025-11-04T01:47:05.354680229-05:00","level":"INFO","msg":"Pulling state from remote storage"}
+{"time":"2025-11-04T01:47:05.354689042-05:00","level":"INFO","msg":"Pull is not allowed, waiting for config change"}
+{"time":"2025-11-04T01:47:05.411893166-05:00","level":"INFO","msg":"Created hidden target for cookie sync","targetID":"246659FF051A8DFB8C37A638564E69CD"}
+{"time":"2025-11-04T01:47:05.434526321-05:00","level":"WARN","msg":"Failed to close hidden target","error":"to close the target, cancel its context or use chromedp.Cancel"}
+{"time":"2025-11-04T01:47:05.436666808-05:00","level":"INFO","msg":"Initial cookie sync completed, marker file created","path":"/home/ubuntu/.config/state-sync/.sync-ready"}
+{"time":"2025-11-04T01:47:05.436724-05:00","level":"INFO","msg":"Watching targets"}
+{"time":"2025-11-04T01:47:05.506512205-05:00","level":"INFO","msg":"Initial target found","targetID":"0F592984C1339FF096E2F518FCE83974"}
+{"time":"2025-11-04T01:47:05.508083879-05:00","level":"INFO","msg":"Target info changed","targetID":"0F592984C1339FF096E2F518FCE83974"}

@@ -1,0 +1,32 @@
+{"time":"2025-11-03T06:10:20.822409998-05:00","level":"INFO","msg":"Sentry initialized","dsn":"https://962d173a894d***","environment":"PROD","release":"6.1.5","sandbox_id":"unknown"}
+{"time":"2025-11-03T06:10:20.822889218-05:00","level":"INFO","msg":"Sentry initialized successfully"}
+{"time":"2025-11-03T06:10:20.822945933-05:00","level":"INFO","msg":"MCP CLI initialized"}
+{"time":"2025-11-03T06:10:20.88835372-05:00","level":"INFO","msg":"Sentry initialized","dsn":"https://962d173a894d***","environment":"PROD","release":"6.1.5","sandbox_id":"unknown"}
+{"time":"2025-11-03T06:10:20.888429009-05:00","level":"INFO","msg":"Sentry initialized successfully"}
+{"time":"2025-11-03T06:10:20.888436031-05:00","level":"INFO","msg":"MCP CLI initialized"}
+{"time":"2025-11-03T06:10:22.550844385-05:00","level":"INFO","msg":"Sentry initialized","dsn":"https://962d173a894d***","environment":"PROD","release":"6.1.5","sandbox_id":"unknown"}
+{"time":"2025-11-03T06:10:22.55091491-05:00","level":"INFO","msg":"Sentry initialized successfully"}
+{"time":"2025-11-03T06:10:22.550923698-05:00","level":"INFO","msg":"MCP CLI initialized"}
+{"time":"2025-11-03T06:10:25.241582536-05:00","level":"INFO","msg":"Sentry initialized","dsn":"https://962d173a894d***","environment":"PROD","release":"6.1.5","sandbox_id":"unknown"}
+{"time":"2025-11-03T06:10:25.241686284-05:00","level":"INFO","msg":"Sentry initialized successfully"}
+{"time":"2025-11-03T06:10:25.241693663-05:00","level":"INFO","msg":"MCP CLI initialized"}
+{"time":"2025-11-03T06:10:28.274767616-05:00","level":"INFO","msg":"Sentry initialized","dsn":"https://962d173a894d***","environment":"PROD","release":"6.1.5","sandbox_id":"unknown"}
+{"time":"2025-11-03T06:10:28.274850623-05:00","level":"INFO","msg":"Sentry initialized successfully"}
+{"time":"2025-11-03T06:10:28.274858541-05:00","level":"INFO","msg":"MCP CLI initialized"}
+{"time":"2025-11-03T06:10:32.995472732-05:00","level":"INFO","msg":"Sentry initialized","dsn":"https://962d173a894d***","environment":"PROD","release":"6.1.5","sandbox_id":"unknown"}
+{"time":"2025-11-03T06:10:32.995547028-05:00","level":"INFO","msg":"Sentry initialized successfully"}
+{"time":"2025-11-03T06:10:32.995555412-05:00","level":"INFO","msg":"MCP CLI initialized"}
+{"time":"2025-11-03T06:10:38.029457221-05:00","level":"INFO","msg":"Sentry initialized","dsn":"https://962d173a894d***","environment":"PROD","release":"6.1.5","sandbox_id":"unknown"}
+{"time":"2025-11-03T06:10:38.029556683-05:00","level":"INFO","msg":"Sentry initialized successfully"}
+{"time":"2025-11-03T06:10:38.029565116-05:00","level":"INFO","msg":"MCP CLI initialized"}
+{"time":"2025-11-03T06:10:44.072495479-05:00","level":"INFO","msg":"Sentry initialized","dsn":"https://962d173a894d***","environment":"PROD","release":"6.1.5","sandbox_id":"unknown"}
+{"time":"2025-11-03T06:10:44.072559157-05:00","level":"INFO","msg":"Sentry initialized successfully"}
+{"time":"2025-11-03T06:10:44.07256536-05:00","level":"INFO","msg":"MCP CLI initialized"}
+{"time":"2025-11-04T01:47:05.201777154-05:00","level":"INFO","msg":"Sentry initialized","dsn":"https://962d173a894d***","environment":"PROD","release":"6.1.5","sandbox_id":"i4940tejz1xv9cvzrwfh5"}
+{"time":"2025-11-04T01:47:05.201847559-05:00","level":"INFO","msg":"Sentry initialized successfully"}
+{"time":"2025-11-04T01:47:05.201853089-05:00","level":"INFO","msg":"MCP CLI initialized"}
+{"time":"2025-11-04T01:47:13.605691121-05:00","level":"INFO","msg":"Sentry initialized","dsn":"https://962d173a894d***","environment":"PROD","release":"6.1.5","sandbox_id":"i4940tejz1xv9cvzrwfh5"}
+{"time":"2025-11-04T01:47:13.605745807-05:00","level":"INFO","msg":"Sentry initialized successfully"}
+{"time":"2025-11-04T01:47:13.6057514-05:00","level":"INFO","msg":"MCP CLI initialized"}
+{"time":"2025-11-04T01:47:13.61197738-05:00","level":"INFO","msg":"Starting MCP RPC server","addr":"localhost:8350"}
+{"time":"2025-11-04T01:47:13.708226797-05:00","level":"INFO","msg":"[Server] MCP RPC server started","addr":"localhost:8350"}

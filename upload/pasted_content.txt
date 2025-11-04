@@ -1,0 +1,102 @@
+Perfect. Here’s a full Manus-ready scaffold you can paste into Manus AI. This will generate a working prototype of a free web app for one-click metadata operations: strip, rewrite, and swap, supporting all major file types. I’ve structured it so Manus will produce frontend + backend + API endpoints ready for deployment.
+
+⸻
+
+
+# Manus AI Project: One-Click Metadata Rewriter Web App
+
+## Project Description:
+Build a **free, public web app** where users can upload any file type (images, videos, audio, PDFs, Office docs) and perform metadata operations:
+- Strip metadata
+- Rewrite metadata
+- Swap metadata between two files
+
+No technical knowledge required. One-click operations. Drag-and-drop interface. Download results immediately. Temporary file storage with auto-deletion.
+
+---
+
+## Frontend Requirements:
+- **Landing Page:** hero section, brief description, “Upload Your File” button.
+- **Upload Area:** drag-and-drop or manual selection.
+- **File Preview:**
+  - Images/Videos → thumbnail preview
+  - Audio/PDF/Office → icon + filename
+- **Operation Buttons:**
+  - Strip Metadata
+  - Rewrite Metadata (auto-generated metadata, optional custom input toggle)
+  - Swap Metadata (upload 2 files)
+- **Progress Bar:** shows processing status.
+- **Download Button:** appears after operation completes.
+- **Batch Upload:** support multiple files at once.
+- **Mobile-first responsive design:** modern, clean UI.
+
+---
+
+## Backend Requirements (FastAPI + Python):
+- **Endpoints:**
+  - `/upload` → store uploaded file temporarily
+  - `/strip` → remove all metadata
+  - `/rewrite` → apply new metadata (auto or user-provided)
+  - `/swap` → copy metadata from one file to another
+  - `/download` → serve processed file
+- **File Handling:**
+  - Detect file type automatically.
+  - Use proper metadata tool:
+    - Images/audio/docs → `exiftool`
+    - Videos → `ffmpeg` / `exiftool`
+    - PDFs → `PyPDF2` / `exiftool`
+  - Auto-generate metadata if none provided:
+    - Title: “Processed by MetaRewrite”
+    - Author: “MetaRewrite Tool”
+    - Date: current date
+  - Limit file size (e.g., 500MB per file)
+  - Temporary files auto-delete after 1 hour.
+  - Handle multiple concurrent users.
+- **Security:**
+  - Validate file types.
+  - HTTPS support.
+  - Optional virus scanning.
+
+---
+
+## AI/Automation Features:
+- Auto-detect file type and suggest default metadata.
+- One-click operation: user selects operation, backend handles everything.
+- Optional advanced metadata toggle (show fields if user wants to customize).
+
+---
+
+## Deployment:
+- Frontend → Vercel / Netlify
+- Backend → Render / Fly.io / Heroku / Dockerized server
+- Provide Dockerfile for backend
+
+---
+
+## Manus AI Instructions:
+- Generate **React frontend** with drag-drop, file preview, progress bar, operation buttons, download button.
+- Generate **FastAPI backend** with endpoints `/upload`, `/strip`, `/rewrite`, `/swap`, `/download`.
+- Integrate **exiftool** and **ffmpeg** for all file types.
+- Ensure one-click seamless metadata rewriting.
+- Auto-delete temporary files after 1 hour.
+- Include optional **advanced metadata input toggle**.
+- Provide **ready-to-deploy folder structure**:
+  - `/frontend` → React/Next.js app
+  - `/backend` → FastAPI + tools
+  - Dockerfile for backend
+- Include minimal **legal disclaimer** on landing page.
+
+---
+
+## Output:
+- Fully functional web app prototype
+- Free-to-use, no login required
+- Supports images, videos, audio, PDFs, and Office docs
+- One-click strip, rewrite, and swap metadata
+
+
+⸻
+
+If you want, I can also draft the folder structure and example FastAPI + React code snippets that Manus will generate, so you have a ready-to-run prototype immediately with one-click metadata rewriting.
+
+Do you want me to do that next?
