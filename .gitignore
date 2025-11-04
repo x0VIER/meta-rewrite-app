@@ -1,0 +1,12 @@
+# System files
+.DS_Store
+.vscode/
+
+# Cache and logs
+.cache/
+*.log
+
+# Dependencies
+node_modules/
+venv/
+__pycache__/
